@@ -4,7 +4,7 @@ A personal developer portfolio website built with HTML5, CSS3, and vanilla JavaS
 
 ## Status
 
-Project structure is initialized. Website design and functionality will be added in later stages.
+The semantic HTML and responsive CSS are in place. JavaScript behaviour will be added in a later stage.
 
 ## Project structure
 

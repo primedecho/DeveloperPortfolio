@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
-  <title id="title">Portrait placeholder</title>
-  <desc id="desc">Placeholder portrait for Steve until a confirmed photo is added.</desc>
-  <rect width="640" height="640" fill="#d9dee7"/>
-  <circle cx="320" cy="250" r="90" fill="#8b95a7"/>
-  <ellipse cx="320" cy="470" rx="150" ry="110" fill="#8b95a7"/>
-</svg>
