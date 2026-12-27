@@ -46,12 +46,14 @@ DeveloperPortfolio/
 ├── .nojekyll
 ├── assets/
 │   └── images/
-└── docs/
-    ├── 01-HTML.md
-    ├── 02-CSS.md
-    ├── 03-JavaScript.md
-    ├── 04-Testing.md
-    └── 05-Deployment.md
+├── docs/
+│   ├── 01-HTML.md
+│   ├── 02-CSS.md
+│   ├── 03-JavaScript.md
+│   ├── 04-Testing.md
+│   └── 05-Deployment.md
+└── submission/
+    └── Submission.md
 ```
 
 ## Run the website locally
@@ -75,3 +77,4 @@ To check GitHub Pages-style subdirectory hosting, serve the parent folder and op
 - [docs/03-JavaScript.md](docs/03-JavaScript.md) describes the interactive features.
 - [docs/04-Testing.md](docs/04-Testing.md) records the integration tests, results and corrections.
 - [docs/05-Deployment.md](docs/05-Deployment.md) records the GitHub Pages deployment and live-site verification.
+- [submission/Submission.md](submission/Submission.md) contains the Coursera submission details and grading checklist.
