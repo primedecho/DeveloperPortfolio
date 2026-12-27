@@ -953,7 +953,7 @@
     <section id="contact" class="contact" aria-labelledby="contact-heading">
       <h2 id="contact-heading">Contact</h2>
       <p>
-        Use the form below to prepare a message. Confirmed contact details will replace the placeholders after review.
+        Use the form below to check a message in the browser. This website has no backend, so messages are not sent. Confirmed contact details will replace the placeholders after review.
       </p>
 
       <address class="contact__details">
@@ -993,7 +993,9 @@
             autocomplete="name"
             required
             aria-required="true"
+            aria-describedby="contact-name-error"
           >
+          <p id="contact-name-error" class="contact-form__field-error" hidden></p>
         </div>
 
         <div class="contact-form__field">
@@ -1005,7 +1007,9 @@
             autocomplete="email"
             required
             aria-required="true"
+            aria-describedby="contact-email-error"
           >
+          <p id="contact-email-error" class="contact-form__field-error" hidden></p>
         </div>
 
         <div class="contact-form__field">
@@ -1016,7 +1020,9 @@
             type="text"
             required
             aria-required="true"
+            aria-describedby="contact-subject-error"
           >
+          <p id="contact-subject-error" class="contact-form__field-error" hidden></p>
         </div>
 
         <div class="contact-form__field">
@@ -1027,7 +1033,9 @@
             rows="6"
             required
             aria-required="true"
+            aria-describedby="contact-message-error"
           ></textarea>
+          <p id="contact-message-error" class="contact-form__field-error" hidden></p>
         </div>
 
         <p id="contact-form-status" class="contact-form__status" role="status" aria-live="polite"></p>

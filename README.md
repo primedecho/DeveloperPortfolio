@@ -4,7 +4,7 @@ A personal developer portfolio website built with HTML5, CSS3, and vanilla JavaS
 
 ## Status
 
-The semantic HTML and responsive CSS are in place. JavaScript behaviour will be added in a later stage.
+The semantic HTML, responsive CSS and vanilla JavaScript interactions are in place. The contact form validates in the browser and does not send messages.
 
 ## Project structure
 
