@@ -106,11 +106,11 @@ Published-site checks:
 
 ## Summary of completed features
 
-- Semantic single-page portfolio for Steve, covering C#, .NET, web development and Bez Leda Studios Android work
+- Semantic single-page portfolio for Steven Jagurić, covering C#, .NET, web development and Bez Leda Studios Android work
 - Accessible navigation, skip link, image alternative text and labelled contact form
 - Consistent responsive styling with CSS custom properties, Flexbox, Grid and media queries
 - JavaScript hamburger menu, smooth section navigation, project filtering, image lightbox and contact-form validation
 - Client-side contact form only; the site has no backend, so messages are not sent
 - Public GitHub Pages deployment from `main` and the repository root
 
-Unconfirmed personal details remain marked as placeholders. No qualifications, employment history, project statistics or contact details were invented for this submission.
+Professional background, employment history, qualifications and contact details are taken from Steven Jagurić's CV.

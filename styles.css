@@ -268,7 +268,9 @@ main {
 
 .hero,
 .about,
+.experience,
 .projects,
+.professional-work,
 .skills,
 .contact {
   scroll-margin-top: calc(var(--header-height) + 1rem);
@@ -291,7 +293,9 @@ main {
 
 .hero__summary,
 .about__content,
+.experience > p,
 .projects > p,
+.professional-work > p,
 .skills > p,
 .contact > p {
   max-width: 46rem;
@@ -364,6 +368,8 @@ main {
 }
 
 .about,
+.experience,
+.professional-work,
 .skills,
 .contact {
   padding: var(--space-lg);
@@ -372,8 +378,64 @@ main {
   border-radius: var(--radius-lg);
 }
 
-.about__content p + p {
+.about__content p + p,
+.about__content h3,
+.about__list {
   margin-top: var(--space-sm);
+}
+
+.about__content h3 {
+  margin-bottom: var(--space-xs);
+}
+
+.about__list {
+  padding-left: 1.2rem;
+}
+
+.about__list li + li {
+  margin-top: var(--space-2xs);
+}
+
+.experience__list,
+.professional-work__list {
+  list-style: none;
+  margin: var(--space-lg) 0 0;
+  padding: 0;
+  display: grid;
+  gap: var(--space-md);
+}
+
+.experience__item,
+.professional-work__item {
+  padding: var(--space-md);
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+
+.experience__meta,
+.professional-work__meta {
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.experience__item ul {
+  margin: var(--space-sm) 0 0;
+  padding-left: 1.2rem;
+}
+
+.experience__item li + li {
+  margin-top: var(--space-2xs);
+}
+
+.professional-work__list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.professional-work__item p:last-child {
+  margin-bottom: 0;
+  color: var(--color-text-muted);
 }
 
 /* -------------------------------------------------------------------------- */
@@ -670,7 +732,8 @@ main {
 
 @media (max-width: 1024px) {
   .project-list,
-  .skills__groups {
+  .skills__groups,
+  .professional-work__list {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -712,7 +775,8 @@ main {
   }
 
   .project-list,
-  .skills__groups {
+  .skills__groups,
+  .professional-work__list {
     grid-template-columns: 1fr;
   }
 

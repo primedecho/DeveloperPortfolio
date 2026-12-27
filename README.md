@@ -1,6 +1,6 @@
 # Developer Portfolio
 
-A personal portfolio website for Steve, a software developer working with C#, .NET and web development, and independently building Android apps and games under Bez Leda Studios.
+A personal portfolio website for Steven Jagurić, a software developer specialising in C#, .NET, application development and integrations, based in Zagreb, Croatia.
 
 The site is a single-page portfolio. It uses only HTML5, CSS3 and vanilla JavaScript. There are no frameworks, npm packages or build tools.
 
@@ -13,20 +13,20 @@ The verified GitHub Pages deployment is:
 ## Features
 
 - Semantic page structure with a skip link, labelled landmarks and a logical heading order
+- About, experience, education, certifications and contact details taken from the CV
 - Responsive layout for mobile, tablet and desktop screens
 - Sticky header with desktop navigation and a mobile hamburger menu
 - Smooth in-page navigation that respects reduced-motion preferences
-- Project cards for confirmed C# / .NET work and Bez Leda Studios Android apps and games
+- Project cards for public C# / .NET work and Bez Leda Studios Android apps and games
+- Selected commercial work described from the CV
 - Category filters for All, C# / .NET, Android apps and Android games
 - Accessible image lightbox with Close, Escape and backdrop dismissal
 - Contact form with client-side validation and clear error messages
 - Keyboard focus styles and visible skip-link behaviour
-- Locally stored project screenshots and a monogram used instead of an unconfirmed photograph
+- Locally stored project screenshots, a downloadable CV and a site monogram
 - Relative asset paths so the site can be served from a GitHub Pages repository subdirectory
 
-The contact form is a browser-only demonstration. This project has no backend, so messages are not sent.
-
-Unconfirmed details such as employment history, qualifications and personal contact information are marked as placeholders.
+The contact form is a browser-only demonstration. This project has no backend, so messages are not sent. Use the published email address or LinkedIn profile for direct contact.
 
 ## Technologies
 
@@ -45,6 +45,7 @@ DeveloperPortfolio/
 ├── .gitignore
 ├── .nojekyll
 ├── assets/
+│   ├── Steven_Jaguric_CV.pdf
 │   └── images/
 ├── docs/
 │   ├── 01-HTML.md

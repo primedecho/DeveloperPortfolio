@@ -197,3 +197,7 @@ GitHub profile and public project URLs are included because they are already pub
 - Project filtering behaviour
 - Lightbox open and close behaviour
 - Contact form validation or submission handling
+
+## Content update
+
+The finished portfolio uses Steven Jagurić's CV for the professional name, About Me, experience, education, certifications, skills and contact details. The page includes Experience and Selected professional work sections, a downloadable CV, and no remaining confirmation placeholders.

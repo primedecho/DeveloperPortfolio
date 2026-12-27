@@ -139,4 +139,4 @@ No other functional, layout, contrast or path issues were found during this revi
 - Automated screenshot capture from the installed Firefox 149 binary. The Firefox headless screenshot command exited without writing image files.
 - Manual visual inspection of every project card at every width. Card layout was checked from screenshots of the first visible projects and from grid-column measurements.
 
-Placeholder contact details, employment history and qualifications remain unchanged because they still need confirmation.
+A later content update replaced the earlier placeholders with confirmed details from Steven Jagurić's CV.
