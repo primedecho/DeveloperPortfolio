@@ -3,10 +3,1071 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Developer Portfolio</title>
+  <meta name="description" content="Portfolio of Steve, a software developer working with C#, .NET and web development, and independently building Android apps and games under Bez Leda Studios.">
+  <title>Steve | Software Developer Portfolio</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <p class="site-title">
+        <a href="#hero">Steve</a>
+      </p>
+
+      <button
+        class="nav-toggle"
+        type="button"
+        aria-controls="primary-navigation"
+        aria-expanded="false"
+        aria-label="Open navigation menu"
+      >
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav id="primary-navigation" class="primary-navigation" aria-label="Primary">
+        <ul class="primary-navigation__list">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Technical Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="hero__content">
+        <h1 id="hero-heading">Steve</h1>
+        <p class="hero__role">Software developer</p>
+        <p class="hero__summary">
+          I work with C#, .NET and web development, and I independently build Android apps and games under Bez Leda Studios.
+        </p>
+        <p class="hero__actions">
+          <a class="button" href="#projects">View projects</a>
+          <a class="button button--secondary" href="#contact">Contact me</a>
+        </p>
+      </div>
+      <figure class="hero__portrait">
+        <img
+          src="assets/images/placeholder-portrait.svg"
+          alt="Placeholder portrait of Steve, software developer. A confirmed photo has not been added yet."
+          width="640"
+          height="640"
+        >
+        <figcaption>Portrait placeholder. A confirmed photo will be added later.</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="about" aria-labelledby="about-heading">
+      <h2 id="about-heading">About Me</h2>
+      <div class="about__content">
+        <p>
+          I am Steve, a software developer with experience in C#, .NET and web development. I also design and publish independent Android apps and games as Bez Leda Studios.
+        </p>
+        <p>
+          My public work includes educational C# and .NET projects, an ASP.NET Core user management API, and independently released Android applications on Google Play.
+        </p>
+        <p>
+          Professional background details that still need confirmation:
+          <span class="placeholder">[Placeholder: confirmed professional background]</span>
+        </p>
+        <p>
+          Employment history:
+          <span class="placeholder">[Placeholder: confirmed employment history]</span>
+        </p>
+        <p>
+          Qualifications:
+          <span class="placeholder">[Placeholder: confirmed qualifications]</span>
+        </p>
+      </div>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-heading">
+      <h2 id="projects-heading">Projects</h2>
+      <p>
+        Selected work from C# and .NET development, plus independently published Bez Leda Studios Android apps and games. Project images are placeholders until confirmed screenshots are added.
+      </p>
+
+      <div class="project-filters" role="group" aria-labelledby="project-filters-heading">
+        <h3 id="project-filters-heading">Filter projects</h3>
+        <button type="button" class="project-filter" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" class="project-filter" data-filter="dotnet" aria-pressed="false">C# / .NET</button>
+        <button type="button" class="project-filter" data-filter="android-app" aria-pressed="false">Android apps</button>
+        <button type="button" class="project-filter" data-filter="android-game" aria-pressed="false">Android games</button>
+      </div>
+
+      <p id="project-filter-status" class="visually-hidden" role="status" aria-live="polite">
+        Showing all projects.
+      </p>
+
+      <ul class="project-list">
+        <li>
+          <article class="project-card" data-category="dotnet" data-featured="true" aria-labelledby="project-inventory-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Inventory Management System console application."
+                data-lightbox-caption="Inventory Management System placeholder screenshot"
+                aria-label="View larger image: Inventory Management System"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Inventory Management System console application."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Inventory Management System placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-inventory-heading">Inventory Management System</h3>
+            <p class="project-card__meta">C# / .NET console application</p>
+            <p>
+              A C# .NET console application for tracking shop products. Users can add, view, sell, restock and remove products from an in-memory inventory during the current session.
+            </p>
+            <ul class="project-card__tags">
+              <li>C#</li>
+              <li>.NET</li>
+              <li>Console application</li>
+            </ul>
+            <p>
+              <a href="https://github.com/primedecho/InventoryManagementSystem" target="_blank" rel="noopener noreferrer">
+                View Inventory Management System on GitHub (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="dotnet" data-featured="true" aria-labelledby="project-library-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Library Management System console application."
+                data-lightbox-caption="Library Management System placeholder screenshot"
+                aria-label="View larger image: Library Management System"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Library Management System console application."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Library Management System placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-library-heading">Library Management System</h3>
+            <p class="project-card__meta">C# / .NET console application</p>
+            <p>
+              A C# .NET console application for managing a small library. Users can add, remove, display, search, borrow and return books, with availability tracked for the current session.
+            </p>
+            <ul class="project-card__tags">
+              <li>C#</li>
+              <li>.NET</li>
+              <li>Console application</li>
+            </ul>
+            <p>
+              <a href="https://github.com/primedecho/LibraryManagementSystem" target="_blank" rel="noopener noreferrer">
+                View Library Management System on GitHub (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="dotnet" data-featured="true" aria-labelledby="project-user-api-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the User Management API project."
+                data-lightbox-caption="User Management API placeholder screenshot"
+                aria-label="View larger image: User Management API"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the User Management API project."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>User Management API placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-user-api-heading">User Management API</h3>
+            <p class="project-card__meta">ASP.NET Core Web API</p>
+            <p>
+              An ASP.NET Core Web API that provides create, read, update and delete endpoints for user records. The project includes request logging, token authentication and error-handling middleware.
+            </p>
+            <ul class="project-card__tags">
+              <li>C#</li>
+              <li>.NET</li>
+              <li>ASP.NET Core</li>
+              <li>REST API</li>
+            </ul>
+            <p>
+              <a href="https://github.com/primedecho/coursera-backend-dev-net" target="_blank" rel="noopener noreferrer">
+                View User Management API on GitHub (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" data-featured="true" aria-labelledby="project-one-pixel-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game One Pixel by Bez Leda Studios."
+                data-lightbox-caption="One Pixel placeholder screenshot"
+                aria-label="View larger image: One Pixel"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game One Pixel by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>One Pixel placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-one-pixel-heading">One Pixel</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A minimalist idle incremental Android game in which a bouncing pixel grows over time. Players upgrade the pixel, unlock colours and discover hidden pixel-art patterns.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.onepixel" target="_blank" rel="noopener noreferrer">
+                View One Pixel on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-one-dot-gallery-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game One Dot Gallery: Idle Art by Bez Leda Studios."
+                data-lightbox-caption="One Dot Gallery: Idle Art placeholder screenshot"
+                aria-label="View larger image: One Dot Gallery: Idle Art"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game One Dot Gallery: Idle Art by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>One Dot Gallery: Idle Art placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-one-dot-gallery-heading">One Dot Gallery: Idle Art</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A cosy idle Android game in which pixel-art paintings are completed over time and collected in a gallery.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.onedotgallery" target="_blank" rel="noopener noreferrer">
+                View One Dot Gallery: Idle Art on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-skippy-stone-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Skippy Stone: Endless Arcade by Bez Leda Studios."
+                data-lightbox-caption="Skippy Stone: Endless Arcade placeholder screenshot"
+                aria-label="View larger image: Skippy Stone: Endless Arcade"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Skippy Stone: Endless Arcade by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Skippy Stone: Endless Arcade placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-skippy-stone-heading">Skippy Stone: Endless Arcade</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A one-tap arcade Android game about timing stone skips across water, chasing a high score and collecting stones.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.skippystone" target="_blank" rel="noopener noreferrer">
+                View Skippy Stone: Endless Arcade on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-clumsy-pigeon-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Clumsy Pigeon by Bez Leda Studios."
+                data-lightbox-caption="Clumsy Pigeon placeholder screenshot"
+                aria-label="View larger image: Clumsy Pigeon"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Clumsy Pigeon by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Clumsy Pigeon placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-clumsy-pigeon-heading">Clumsy Pigeon</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A rooftop runner Android game in which a pigeon runs, jumps and double-jumps across city buildings while collecting breadcrumbs.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.clumsypigeon" target="_blank" rel="noopener noreferrer">
+                View Clumsy Pigeon on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-swinging-scrap-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Swinging Scrap by Bez Leda Studios."
+                data-lightbox-caption="Swinging Scrap placeholder screenshot"
+                aria-label="View larger image: Swinging Scrap"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Swinging Scrap by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Swinging Scrap placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-swinging-scrap-heading">Swinging Scrap</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A one-tap Android survival game in which the player reverses a swinging wrecking ball to intercept approaching robots.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.swingingscrap" target="_blank" rel="noopener noreferrer">
+                View Swinging Scrap on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-last-pancake-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Last Pancake by Bez Leda Studios."
+                data-lightbox-caption="Last Pancake placeholder screenshot"
+                aria-label="View larger image: Last Pancake"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Last Pancake by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Last Pancake placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-last-pancake-heading">Last Pancake</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A one-tap arcade Android game about timing a pancake flip from one frying pan to the next.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.lastpancake" target="_blank" rel="noopener noreferrer">
+                View Last Pancake on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-sudoku-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Brain Training: Sudoku by Bez Leda Studios."
+                data-lightbox-caption="Brain Training: Sudoku placeholder screenshot"
+                aria-label="View larger image: Brain Training: Sudoku"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Brain Training: Sudoku by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Brain Training: Sudoku placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-sudoku-heading">Brain Training: Sudoku</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              A classic 9×9 Sudoku Android game with offline play, pencil notes and saved progress.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.braintraining.sudoku" target="_blank" rel="noopener noreferrer">
+                View Brain Training: Sudoku on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-wordsearch-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Brain Training: Wordsearch by Bez Leda Studios."
+                data-lightbox-caption="Brain Training: Wordsearch placeholder screenshot"
+                aria-label="View larger image: Brain Training: Wordsearch"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Brain Training: Wordsearch by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Brain Training: Wordsearch placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-wordsearch-heading">Brain Training: Wordsearch</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              An Android word-search game with themed 10×10 puzzles, offline play and saved progress.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.braintraining.wordsearch" target="_blank" rel="noopener noreferrer">
+                View Brain Training: Wordsearch on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-game" aria-labelledby="project-word-lock-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android game Brain Training: Word Lock by Bez Leda Studios."
+                data-lightbox-caption="Brain Training: Word Lock placeholder screenshot"
+                aria-label="View larger image: Brain Training: Word Lock"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android game Brain Training: Word Lock by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Brain Training: Word Lock placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-word-lock-heading">Brain Training: Word Lock</h3>
+            <p class="project-card__meta">Bez Leda Studios Android game</p>
+            <p>
+              An Android word puzzle game in which players turn letter rings to spell a hidden word and open a lock.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>Game development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.braintraining.wordlock" target="_blank" rel="noopener noreferrer">
+                View Brain Training: Word Lock on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-flag-quiz-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Flag Quiz: World Geography by Bez Leda Studios."
+                data-lightbox-caption="Flag Quiz: World Geography placeholder screenshot"
+                aria-label="View larger image: Flag Quiz: World Geography"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Flag Quiz: World Geography by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Flag Quiz: World Geography placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-flag-quiz-heading">Flag Quiz: World Geography</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android geography quiz app covering flags, countries, capitals and continents, with practice and quiz modes.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.flagquiz" target="_blank" rel="noopener noreferrer">
+                View Flag Quiz: World Geography on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-pomodoro-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Pomodoro Tracker by Bez Leda Studios."
+                data-lightbox-caption="Pomodoro Tracker placeholder screenshot"
+                aria-label="View larger image: Pomodoro Tracker"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Pomodoro Tracker by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Pomodoro Tracker placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-pomodoro-heading">Pomodoro Tracker</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android focus timer based on the Pomodoro Technique, with customisable sessions and local progress tracking.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.pomodorotracker" target="_blank" rel="noopener noreferrer">
+                View Pomodoro Tracker on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-freelance-clock-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Freelance Clock by Bez Leda Studios."
+                data-lightbox-caption="Freelance Clock placeholder screenshot"
+                aria-label="View larger image: Freelance Clock"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Freelance Clock by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Freelance Clock placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-freelance-clock-heading">Freelance Clock</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android work timer for tracking sessions, clients, projects and estimated earnings from recorded time.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.freelanceclock" target="_blank" rel="noopener noreferrer">
+                View Freelance Clock on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-expense-tracker-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Expense Tracker and Budget by Bez Leda Studios."
+                data-lightbox-caption="Expense Tracker &amp; Budget placeholder screenshot"
+                aria-label="View larger image: Expense Tracker &amp; Budget"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Expense Tracker and Budget by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Expense Tracker &amp; Budget placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-expense-tracker-heading">Expense Tracker &amp; Budget</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android app for recording everyday expenses, organising categories and tracking monthly budgets on the device.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.simpleexpensetracker" target="_blank" rel="noopener noreferrer">
+                View Expense Tracker &amp; Budget on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-shiftora-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Shiftora: Shift Work Calendar by Bez Leda Studios."
+                data-lightbox-caption="Shiftora: Shift Work Calendar placeholder screenshot"
+                aria-label="View larger image: Shiftora: Shift Work Calendar"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Shiftora: Shift Work Calendar by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Shiftora: Shift Work Calendar placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-shiftora-heading">Shiftora: Shift Work Calendar</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android calendar app for planning rotating shifts, recording hours and reviewing a work schedule.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.shiftora" target="_blank" rel="noopener noreferrer">
+                View Shiftora: Shift Work Calendar on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-fitness-timer-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Fitness Interval Timer: HIIT by Bez Leda Studios."
+                data-lightbox-caption="Fitness Interval Timer: HIIT placeholder screenshot"
+                aria-label="View larger image: Fitness Interval Timer: HIIT"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Fitness Interval Timer: HIIT by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Fitness Interval Timer: HIIT placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-fitness-timer-heading">Fitness Interval Timer: HIIT</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android workout timer with interval, HIIT, Tabata, stopwatch and custom routine modes.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.fitnesstimer" target="_blank" rel="noopener noreferrer">
+                View Fitness Interval Timer: HIIT on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-pantry-check-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Pantry Check by Bez Leda Studios."
+                data-lightbox-caption="Pantry Check placeholder screenshot"
+                aria-label="View larger image: Pantry Check"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Pantry Check by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Pantry Check placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-pantry-check-heading">Pantry Check</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android household inventory app for tracking fridge, freezer and pantry items, expiry dates and shopping lists.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.pantrycheck" target="_blank" rel="noopener noreferrer">
+                View Pantry Check on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+
+        <li>
+          <article class="project-card" data-category="android-app" aria-labelledby="project-grocery-total-heading">
+            <figure class="project-card__media">
+              <button
+                class="project-lightbox-trigger"
+                type="button"
+                data-lightbox-src="assets/images/placeholder-project.svg"
+                data-lightbox-alt="Placeholder screenshot of the Android app Grocery Total by Bez Leda Studios."
+                data-lightbox-caption="Grocery Total placeholder screenshot"
+                aria-label="View larger image: Grocery Total"
+                aria-haspopup="dialog"
+                aria-controls="project-lightbox"
+              >
+                <img
+                  src="assets/images/placeholder-project.svg"
+                  alt="Placeholder screenshot of the Android app Grocery Total by Bez Leda Studios."
+                  width="960"
+                  height="540"
+                >
+              </button>
+              <figcaption>Grocery Total placeholder screenshot</figcaption>
+            </figure>
+            <h3 id="project-grocery-total-heading">Grocery Total</h3>
+            <p class="project-card__meta">Bez Leda Studios Android app</p>
+            <p>
+              An Android shopping-list app that tracks grocery prices and a running basket total against an optional budget.
+            </p>
+            <ul class="project-card__tags">
+              <li>Android</li>
+              <li>App development</li>
+              <li>Bez Leda Studios</li>
+            </ul>
+            <p>
+              <a href="https://play.google.com/store/apps/details?id=com.bezledastudios.grocerytotal" target="_blank" rel="noopener noreferrer">
+                View Grocery Total on Google Play (opens in a new tab)
+              </a>
+            </p>
+          </article>
+        </li>
+      </ul>
+    </section>
+
+    <section id="skills" class="skills" aria-labelledby="skills-heading">
+      <h2 id="skills-heading">Technical Skills</h2>
+      <p>
+        Skills listed here reflect the work described on this page. Additional tools can be added after confirmation.
+      </p>
+
+      <div class="skills__groups">
+        <section class="skills__group" aria-labelledby="skills-backend-heading">
+          <h3 id="skills-backend-heading">C# and .NET</h3>
+          <ul>
+            <li>C#</li>
+            <li>.NET</li>
+            <li>ASP.NET Core Web API</li>
+            <li>Console applications</li>
+          </ul>
+        </section>
+
+        <section class="skills__group" aria-labelledby="skills-web-heading">
+          <h3 id="skills-web-heading">Web development</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+          </ul>
+        </section>
+
+        <section class="skills__group" aria-labelledby="skills-android-heading">
+          <h3 id="skills-android-heading">Android and game development</h3>
+          <ul>
+            <li>Independent Android app development</li>
+            <li>Independent Android game development</li>
+            <li>Google Play publishing under Bez Leda Studios</li>
+          </ul>
+        </section>
+      </div>
+
+      <p>
+        Other skills:
+        <span class="placeholder">[Placeholder: additional confirmed technical skills]</span>
+      </p>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-heading">
+      <h2 id="contact-heading">Contact</h2>
+      <p>
+        Use the form below to prepare a message. Confirmed contact details will replace the placeholders after review.
+      </p>
+
+      <address class="contact__details">
+        <p>
+          Email:
+          <span class="placeholder">[Placeholder: confirmed email address]</span>
+        </p>
+        <p>
+          Location:
+          <span class="placeholder">[Placeholder: confirmed location]</span>
+        </p>
+        <p>
+          LinkedIn:
+          <span class="placeholder">[Placeholder: confirmed LinkedIn URL]</span>
+        </p>
+        <p>
+          GitHub:
+          <a href="https://github.com/primedecho" target="_blank" rel="noopener noreferrer">
+            github.com/primedecho (opens in a new tab)
+          </a>
+        </p>
+        <p>
+          Bez Leda Studios:
+          <a href="https://play.google.com/store/apps/developer?id=Bez+Leda+Studios" target="_blank" rel="noopener noreferrer">
+            Google Play developer page (opens in a new tab)
+          </a>
+        </p>
+      </address>
+
+      <form id="contact-form" class="contact-form" action="#" method="post">
+        <div class="contact-form__field">
+          <label for="contact-name">Name</label>
+          <input
+            id="contact-name"
+            name="name"
+            type="text"
+            autocomplete="name"
+            required
+            aria-required="true"
+          >
+        </div>
+
+        <div class="contact-form__field">
+          <label for="contact-email">Email</label>
+          <input
+            id="contact-email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            required
+            aria-required="true"
+          >
+        </div>
+
+        <div class="contact-form__field">
+          <label for="contact-subject">Subject</label>
+          <input
+            id="contact-subject"
+            name="subject"
+            type="text"
+            required
+            aria-required="true"
+          >
+        </div>
+
+        <div class="contact-form__field">
+          <label for="contact-message">Message</label>
+          <textarea
+            id="contact-message"
+            name="message"
+            rows="6"
+            required
+            aria-required="true"
+          ></textarea>
+        </div>
+
+        <p id="contact-form-status" class="contact-form__status" role="status" aria-live="polite"></p>
+
+        <button type="submit">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Steve. Portfolio content is limited to confirmed public work and clearly marked placeholders.</p>
+    <nav aria-label="Footer">
+      <ul class="site-footer__list">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Technical Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <dialog id="project-lightbox" class="project-lightbox" aria-labelledby="project-lightbox-heading">
+    <div class="project-lightbox__content">
+      <h2 id="project-lightbox-heading">Project image</h2>
+      <form method="dialog">
+        <button type="submit" class="project-lightbox__close" aria-label="Close project image">Close</button>
+      </form>
+      <figure class="project-lightbox__figure">
+        <img
+          id="project-lightbox-image"
+          src="assets/images/placeholder-project.svg"
+          alt=""
+          width="960"
+          height="540"
+        >
+        <figcaption id="project-lightbox-caption">Select a project image to view it here.</figcaption>
+      </figure>
+    </div>
+  </dialog>
+
   <script src="script.js"></script>
 </body>
 </html>
