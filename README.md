@@ -4,6 +4,12 @@ A personal portfolio website for Steve, a software developer working with C#, .N
 
 The site is a single-page portfolio. It uses only HTML5, CSS3 and vanilla JavaScript. There are no frameworks, npm packages or build tools.
 
+## Live website
+
+The verified GitHub Pages deployment is:
+
+[https://primedecho.github.io/DeveloperPortfolio/](https://primedecho.github.io/DeveloperPortfolio/)
+
 ## Features
 
 - Semantic page structure with a skip link, labelled landmarks and a logical heading order
@@ -37,13 +43,15 @@ DeveloperPortfolio/
 ├── script.js
 ├── README.md
 ├── .gitignore
+├── .nojekyll
 ├── assets/
 │   └── images/
 └── docs/
     ├── 01-HTML.md
     ├── 02-CSS.md
     ├── 03-JavaScript.md
-    └── 04-Testing.md
+    ├── 04-Testing.md
+    └── 05-Deployment.md
 ```
 
 ## Run the website locally
@@ -66,3 +74,4 @@ To check GitHub Pages-style subdirectory hosting, serve the parent folder and op
 - [docs/02-CSS.md](docs/02-CSS.md) describes the visual design and responsive layout.
 - [docs/03-JavaScript.md](docs/03-JavaScript.md) describes the interactive features.
 - [docs/04-Testing.md](docs/04-Testing.md) records the integration tests, results and corrections.
+- [docs/05-Deployment.md](docs/05-Deployment.md) records the GitHub Pages deployment and live-site verification.
